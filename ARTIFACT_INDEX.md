@@ -20,3 +20,13 @@ Frozen: 2026-07-20. This index records retained evidence and negative/explorator
 ## Exclusion boundary
 
 Large raw run trees, direction/proposal caches, unredacted API responses, credentials, temporary LaTeX files, and bytecode are not duplicated in this public snapshot. Frozen processed reports and protocols are public; live recapture requires external service access. The full local raw directories remain under `paper/q1/experiment_outputs` and must be deposited separately if the journal requests them.
+
+
+## Evidence-closure source linkage
+
+The evidence-closure revision is maintained on the public GitHub branch
+`revision/evidence-closure-20261211`. The matching v3 archive preserves these
+report and protocol paths under its root `artifacts/` directory. The immutable
+commit and release tag are recorded in the archive metadata and the
+resubmission package after finalization. The v3 archive embeds the unchanged v2
+ZIP byte-for-byte.

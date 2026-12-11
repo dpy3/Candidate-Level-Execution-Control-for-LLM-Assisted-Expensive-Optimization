@@ -4,4 +4,4 @@ This public software release accompanies the manuscript and is available at http
 
 Cached semantic proposals permit offline replay without new model calls. Live proposal capture requires a separately configured external model service and reviewer-supplied credentials. API keys, unredacted service responses, local environment files, bytecode, manuscript source, manuscript source and local absolute paths are excluded from this release.
 
-The repository is versioned with Git and released under the MIT License; a DOI can be added after repository archival.
+The repository is versioned with Git and released under the MIT License. The evidence archive uses CC BY 4.0 for authored data and documentation. A DOI will be added after the Zenodo record is formally published.

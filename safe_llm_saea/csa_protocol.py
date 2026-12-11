@@ -7,9 +7,6 @@ from dataclasses import dataclass
 from collections import Counter
 from typing import Any, Callable, Dict, Iterable, List, Mapping, Sequence
 
-import numpy as np
-
-
 CSA_PIPELINE_STATES = ("returned", "validated", "selected", "admitted", "evaluated")
 CSA_OUTCOME_STATES = ("population_accepted", "best_update")
 CSA_STATES = CSA_PIPELINE_STATES + CSA_OUTCOME_STATES

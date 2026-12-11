@@ -14,3 +14,6 @@ authors:
     given-names: "Václav"
 year: 2026
 license: MIT
+repository-code: "https://github.com/dpy3/Candidate-Level-Execution-Control-for-LLM-Assisted-Expensive-Optimization"
+version: "evidence-closure-20261211"
+date-released: 2026-12-11

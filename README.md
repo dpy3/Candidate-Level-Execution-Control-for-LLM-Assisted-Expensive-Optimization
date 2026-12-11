@@ -15,6 +15,7 @@ No new acquisition experiment is launched by this snapshot. Frozen proposal cach
 - `audits/`: claim-evidence, citation, partial-intervention, and submission audit records.
 - `ARTIFACT_INDEX.md`: claim-to-artifact mapping with hashes and API/replay boundaries.
 - `MANIFEST_SHA256.txt`: SHA-256 manifest for the snapshot.
+- `scripts/verify_pso_strict_zero_records.py`: live-checker verification for the 20 retained PSO strict-zero records. The script is included in the v3 evidence archive and is not a replacement for event-level lifecycle auditing.
 
 ## Installation and checks
 
